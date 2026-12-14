@@ -31,15 +31,18 @@
   <img src="./github-stats.svg?v=20261103" height="185" alt="GitHub Stats" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats-fehscudi.vercel.app/?user=Fehscudiero&theme=tokyonight&hide_border=true&background=0D1117&locale=pt-br&cache_seconds=1800&v=20261103" height="185" alt="GitHub Streak" />
-</p>
-
 <br/>
 
 ### 🛠 Tech Stack & System Core
 
 <img src="https://skillicons.dev/icons?i=vite,tailwind,html,css,js,ts,nodejs,react,nextjs,python,php,mysql,linux,git,vscode,docker,firebase,figma&perline=8" width="90%" />
+
+<br/>
+<br/>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats-fehscudi.vercel.app/?user=Fehscudiero&theme=tokyonight&hide_border=true&background=0D1117&locale=pt-br&cache_seconds=1800&v=20261103" height="185" alt="GitHub Streak" />
+</p>
 
 <br/>
 <br/>
